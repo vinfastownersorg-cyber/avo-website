@@ -1,38 +1,38 @@
 {
   "US Investor Relations": {
     "url": "https://vinfastauto.us/investor-relations/",
-    "hash": "b80cc43eb502796f5d63ce19ee26d03bd8bfd82a870cc8b73875f300c554acb5",
-    "last_checked": "2026-12-01T12:59:19.952642",
-    "content_length": 8376
+    "hash": "9af36b77ec2ae75a3216f7f24f7265cf650ac1f1080eac53356fc39f2b872352",
+    "last_checked": "2026-12-02T19:07:05.530634",
+    "content_length": 8444
   },
   "US Newsroom": {
     "url": "https://vinfastauto.us/newsroom",
-    "hash": "7e3355ad66d3838c419cfbc1127e621ce762fae4cb1f8dfd9e35d4c93a84d89d",
-    "last_checked": "2026-12-01T12:59:20.269037",
-    "content_length": 18294
+    "hash": "dd3c801ab57f5a5740102b4c71a6b86cb8fc4253e4e78d15ae27e21fe0e7430e",
+    "last_checked": "2026-12-02T19:07:05.860050",
+    "content_length": 18236
   },
   "CA Newsroom (EN)": {
     "url": "https://vinfastauto.ca/en/newsroom",
     "hash": "f84e6a2d0bbee4f204109a0e99463e0252a57ad85e665e88ece64cbd4196ba69",
-    "last_checked": "2026-12-01T12:59:20.952787",
+    "last_checked": "2026-12-02T19:07:06.556872",
     "content_length": 7503
   },
   "US Homepage": {
     "url": "https://vinfastauto.us/",
-    "hash": "97972ef2fcf946004292ab275a8d62ccd20333f7ea5ce063d3ed10a1129633ab",
-    "last_checked": "2026-12-01T12:59:21.383645",
-    "content_length": 17201
+    "hash": "b3833fc9bd0033796c3c5e79a47a89e97e7c83c3f9ca0ef6b669712ef6a41bfd",
+    "last_checked": "2026-12-02T19:07:07.041373",
+    "content_length": 17173
   },
   "CA Homepage": {
     "url": "https://vinfastauto.ca/en",
     "hash": "7714d930da02403f21358c9da9832d52945345bddd20f9d0953039fc0dfb2a65",
-    "last_checked": "2026-12-01T12:59:22.231391",
+    "last_checked": "2026-12-02T19:07:07.664998",
     "content_length": 5356
   },
   "VinFast Owners": {
     "url": "https://vinfastowners.org",
     "hash": "04089f4e7b268ba3d7e8453d523dd3696508d053ce0491a788b8a050a4ce1bfc",
-    "last_checked": "2026-12-01T12:59:23.027512",
+    "last_checked": "2026-12-02T19:07:10.494819",
     "content_length": 6957
   }
 }
