@@ -2,37 +2,37 @@
   "US Investor Relations": {
     "url": "https://vinfastauto.us/investor-relations/",
     "hash": "ab27dab8f54203bb88735a430842be47effc28464d7a8565597308b1d9e12766",
-    "last_checked": "2026-12-08T08:59:12.776282",
+    "last_checked": "2026-12-09T08:31:29.718355",
     "content_length": 8472
   },
   "US Newsroom": {
     "url": "https://vinfastauto.us/newsroom",
     "hash": "e1c6088cd4f330eca0ede7ab4639a1dcbfbedb1b81060527fa1e4eb419302094",
-    "last_checked": "2026-12-08T08:59:13.102367",
+    "last_checked": "2026-12-09T08:31:30.075775",
     "content_length": 18452
   },
   "CA Newsroom (EN)": {
     "url": "https://vinfastauto.ca/en/newsroom",
     "hash": "f84e6a2d0bbee4f204109a0e99463e0252a57ad85e665e88ece64cbd4196ba69",
-    "last_checked": "2026-12-08T08:59:13.766299",
+    "last_checked": "2026-12-09T08:31:32.304723",
     "content_length": 7503
   },
   "US Homepage": {
     "url": "https://vinfastauto.us/",
     "hash": "8999b2500b1844659e4383904d05482927d4f3524baa488040b3db9c342194c1",
-    "last_checked": "2026-12-08T08:59:14.200197",
+    "last_checked": "2026-12-09T08:31:32.904536",
     "content_length": 17389
   },
   "CA Homepage": {
     "url": "https://vinfastauto.ca/en",
     "hash": "7714d930da02403f21358c9da9832d52945345bddd20f9d0953039fc0dfb2a65",
-    "last_checked": "2026-12-08T08:59:15.097798",
+    "last_checked": "2026-12-09T08:31:33.890203",
     "content_length": 5356
   },
   "VinFast Owners": {
     "url": "https://vinfastowners.org",
     "hash": "04089f4e7b268ba3d7e8453d523dd3696508d053ce0491a788b8a050a4ce1bfc",
-    "last_checked": "2026-12-08T08:59:15.672010",
+    "last_checked": "2026-12-09T08:31:37.141465",
     "content_length": 6957
   }
 }
